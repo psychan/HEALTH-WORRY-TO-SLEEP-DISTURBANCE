@@ -1,0 +1,11 @@
+"node_code","bridge_strength","n_other_communities","node","community","source","bridge_strength_nt","abs_diff"
+"qol17",0.377,3,"QoL","functioning","direct computation; networktools values in next column",0.377,0
+"phq9_d",0.355,3,"Depression","internalising","direct computation; networktools values in next column",0.355,0
+"schlaf_5",0.353,3,"Sleep","functioning","direct computation; networktools values in next column",0.353,0
+"mhem1",0.318,3,"Health","infection & appraisal","direct computation; networktools values in next column",0.318,0
+"gad7_c",0.269,3,"Anxiety","internalising","direct computation; networktools values in next column",0.269,0
+"sport2",0.224,3,"Exercise","behaviour","direct computation; networktools values in next column",0.224,0
+"phqd_a",0.135,3,"Stressor","infection & appraisal","direct computation; networktools values in next column",0.135,0
+"covid1",0.113,3,"COVID-19","infection & appraisal","direct computation; networktools values in next column",0.113,0
+"phq9_i",0.106,3,"Self-Harm","internalising","direct computation; networktools values in next column",0.106,0
+"alk_1",0,3,"Alcohol","behaviour","direct computation; networktools values in next column",0,0

@@ -1,0 +1,11 @@
+"node_code","node","spec","sd_ri","icc","singular"
+"covid1","COVID-19","raw series",0.0084,0.012,FALSE
+"mhem1","Health","raw series",0.7019,0.729,FALSE
+"phqd_a","Stressor","raw series",0.5453,0.602,FALSE
+"phq9_d","Depression","raw series",0.8252,0.702,FALSE
+"phq9_i","Self-Harm","raw series",0.507,0.774,FALSE
+"gad7_c","Anxiety","raw series",0.8399,0.731,FALSE
+"qol17","QoL","raw series",0.9379,0.711,FALSE
+"schlaf_5","Sleep","raw series",0.9889,0.754,FALSE
+"sport2","Exercise","raw series",1.1396,0.703,FALSE
+"alk_1","Alcohol","raw series",1.0421,0.762,FALSE

@@ -1,0 +1,10 @@
+"statistic","value"
+"n lagged occasions",8187
+"median lag (days)",7.86
+"IQR low",6.98
+"IQR high",13.87
+"pct lag <= 7 days",28.28
+"pct lag <= 13 days",70.86
+"pct lag > 13 days",29.14
+"pct lag > 21 days",11.98
+"pct of pairs with gap_blocks > 1",32.73

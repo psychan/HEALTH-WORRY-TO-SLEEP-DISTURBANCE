@@ -1,0 +1,4 @@
+figure notes: 2026-11-30 16:37:55
+Figure1_temporal.pdf: orientation verified ([from, to] matrix; arrows run from 'from' to 'to' as in the edge table).
+Figure1_temporal.pdf: written (15 KB).
+Figure2_contemporaneous.pdf: written (10 KB).

@@ -1,0 +1,10 @@
+"construct","item_joint","load_joint","item_single","load_single","same_item"
+"anxiety",NA,NA,"gad7_c",0.823,NA
+"depress",NA,NA,"phq9_a",0.839,NA
+"quality",NA,NA,"qol17",0.873,NA
+"sleep",NA,NA,"schlaf_7",0.871,NA
+"stress","phqd_a",0.755810658199374,"phqd_a2",0.812,FALSE
+"stress","phqd_a",0.755810658199374,"phqd_a2",0.812,FALSE
+"stress","phqd_a",0.755810658199374,"phqd_a2",0.812,FALSE
+"stress","phqd_a",0.755810658199374,"phqd_a2",0.812,FALSE
+"stress","phqd_a",0.755810658199374,"phqd_a2",0.812,FALSE

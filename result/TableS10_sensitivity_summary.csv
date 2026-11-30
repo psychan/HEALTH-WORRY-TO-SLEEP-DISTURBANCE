@@ -1,0 +1,14 @@
+"variant","n_edges","jaccard_vs_main","sleep_dep","sleep_anx","anx_dep"
+"main (published items)",26,1,0.091,0.082,0.148
+"QoL = qol1",53,0.317,0.09,0.081,0.148
+"QoL = qol19",51,0.305,0.089,0.08,0.144
+"Depression = phq9_b",44,0.296,NA,0.096,NA
+"Depression = phq9_f",46,0.286,NA,0.102,NA
+"Sleep = schlaf_3",44,0.373,NA,NA,0.158
+"Sleep = schlaf_4",43,0.38,NA,NA,0.157
+"factor scores",50,0.027,NA,NA,NA
+"without Sleep node",37,0.432,NA,NA,0.164
+"lag 1-13 days only",49,0.471,0.082,0.09,0.151
+"lag 5-9 days only",54,0.455,0.106,0.089,0.171
+"available-case per equation",49,0.531,0.091,0.082,0.148
+"scale-free threshold |b_std| >= 0.05",11,0.423,0.091,0.082,0.148

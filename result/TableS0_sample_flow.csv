@@ -1,0 +1,8 @@
+"step","n_rows","n_persons","note"
+"raw export",11541,1488,""
+"valid timestamp",11541,1488,""
+"one entry per calendar day",11299,1488,""
+">= 3 weekly blocks per person",10183,736,""
+"one observation per weekly block",8966,736,""
+"complete on 10 nodes + lag available (MAIN)",8187,736,""
+"all weekly occasions (available-case sensitivity)",8230,736,""

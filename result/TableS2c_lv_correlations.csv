@@ -1,0 +1,11 @@
+"factor_a","factor_b","r"
+"depress","anxiety",1.01
+"depress","quality",-0.901
+"anxiety","quality",-0.866
+"anxiety","sleep",0.835
+"depress","sleep",0.815
+"stress","anxiety",0.806
+"stress","depress",0.775
+"stress","quality",-0.76
+"quality","sleep",-0.749
+"stress","sleep",0.657
